@@ -1,0 +1,21 @@
+# 忽略数据
+data/
+
+# 忽略 Jupyter 中间文件
+.ipynb_checkpoints/
+
+# 忽略 Python 编译文件
+__pycache__/
+*.pyc
+
+# 忽略 snakemake 工作流中间文件
+.snakemake/
+
+# 忽略大文件/临时输出（如有需要）
+*.h5
+*.npz
+*.h5ad
+*.npy
+scratch/
+tmp/
+

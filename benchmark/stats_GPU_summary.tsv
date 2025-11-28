@@ -1,0 +1,27 @@
+parameter	value	gpu	threads	N (repeats)	CPU time mean [s]	CPU time std [s]	wall time mean [s]	wall time std [s]	max memory mean [MB]	max memory std [MB]
+input_size	1000	True		5	0.053	0.001	0.044	0.002	4.05	0.11
+input_size	2000	True		5	0.098	0.001	0.091	0.0	15.62	0.05
+input_size	4000	True		5	0.262	0.014	0.251	0.013	60.04	1.74
+input_size	8000	True		5	0.754	0.019	0.747	0.02	239.0	4.22
+input_size	12000	True		5	1.981	0.14	1.975	0.14	547.73	2.61
+n_labels	10	True		5	0.158	0.012	0.152	0.012	51.68	20.4
+n_labels	20	True		5	0.294	0.013	0.283	0.012	60.75	0.0
+n_labels	40	True		5	0.446	0.03	0.424	0.029	60.76	0.01
+binsize	1	True		5	8.897	0.109	9.158	0.107	122.11	0.08
+binsize	2	True		5	2.326	0.006	2.333	0.007	0.0	0.0
+binsize	4	True		5	0.544	0.004	0.536	0.004	0.0	0.0
+binsize	8	True		5	0.242	0.016	0.235	0.015	0.0	0.0
+binsize	16	True		5	0.168	0.026	0.161	0.023	0.0	0.0
+radius	2	True		5	0.278	0.022	0.27	0.022	0.0	0.0
+radius	4	True		5	0.227	0.012	0.218	0.012	0.0	0.0
+radius	8	True		5	0.213	0.01	0.203	0.009	0.0	0.0
+radius	16	True		5	0.219	0.025	0.211	0.024	0.0	0.0
+n_clusters	5	True		5	0.27	0.024	0.261	0.024	0.0	0.0
+n_clusters	10	True		5	0.27	0.017	0.259	0.015	0.0	0.0
+n_clusters	20	True		5	0.25	0.02	0.241	0.019	0.0	0.0
+clustering	kmeans	True		5	0.282	0.015	0.273	0.013	0.0	0.0
+clustering	gmm	True		5	1.159	0.774	1.118	0.765	9.36	15.42
+clustering	leiden	True		5	6.596	0.082	6.53	0.075	8.63	19.16
+neighborhood	square	True		5	0.247	0.014	0.236	0.015	0.0	0.0
+neighborhood	circle	True		5	0.249	0.021	0.241	0.021	0.0	0.0
+neighborhood	gaussian	True		5	0.26	0.022	0.252	0.021	0.0	0.0

@@ -1,0 +1,193 @@
+JobID	CPU time [s]	wall time [s]	State	max memory [MB]	parameter	value	gpu	threads	phase	repeat_idx
+4508576	21.144	4.099	COMPLETED	903.14	threads	1	False	1	warmup	
+4508577	18.778	1.05	COMPLETED	228.96	threads	1	False	1	repeat	1.0
+4508578	19.344	1.093	COMPLETED	110.16	threads	1	False	1	repeat	2.0
+4508579	19.779	1.085	COMPLETED	130.8	threads	1	False	1	repeat	3.0
+4508580	20.011	1.081	COMPLETED	64.75	threads	1	False	1	repeat	4.0
+4508581	19.657	1.073	COMPLETED	94.54	threads	1	False	1	repeat	5.0
+4508582	21.577	1.154	COMPLETED	57.44	threads	2	False	2	warmup	
+4508583	19.876	1.076	COMPLETED	95.28	threads	2	False	2	repeat	1.0
+4508584	19.87	1.086	COMPLETED	77.44	threads	2	False	2	repeat	2.0
+4508585	20.005	1.085	COMPLETED	75.91	threads	2	False	2	repeat	3.0
+4508586	20.02	1.089	COMPLETED	3.55	threads	2	False	2	repeat	4.0
+4508587	20.282	1.094	COMPLETED	38.62	threads	2	False	2	repeat	5.0
+4508588	20.776	1.117	COMPLETED	85.09	threads	4	False	4	warmup	
+4508589	19.825	1.087	COMPLETED	38.31	threads	4	False	4	repeat	1.0
+4508590	21.395	1.126	COMPLETED	0.0	threads	4	False	4	repeat	2.0
+4508591	19.946	1.082	COMPLETED	37.89	threads	4	False	4	repeat	3.0
+4508592	20.014	1.089	COMPLETED	34.46	threads	4	False	4	repeat	4.0
+4508593	20.252	1.085	COMPLETED	0.0	threads	4	False	4	repeat	5.0
+4508594	19.974	1.072	COMPLETED	19.25	threads	8	False	8	warmup	
+4508595	20.257	1.102	COMPLETED	38.25	threads	8	False	8	repeat	1.0
+4508596	21.134	1.151	COMPLETED	55.61	threads	8	False	8	repeat	2.0
+4508597	20.11	1.091	COMPLETED	15.53	threads	8	False	8	repeat	3.0
+4508598	20.185	1.125	COMPLETED	57.6	threads	8	False	8	repeat	4.0
+4508599	20.312	1.112	COMPLETED	34.15	threads	8	False	8	repeat	5.0
+4508600	21.14	1.143	COMPLETED	19.42	threads	16	False	16	warmup	
+4508601	20.335	1.116	COMPLETED	37.96	threads	16	False	16	repeat	1.0
+4508602	19.949	1.072	COMPLETED	0.73	threads	16	False	16	repeat	2.0
+4508603	19.964	1.071	COMPLETED	0.0	threads	16	False	16	repeat	3.0
+4508604	20.291	1.087	COMPLETED	37.57	threads	16	False	16	repeat	4.0
+4508605	20.029	1.086	COMPLETED	72.91	threads	16	False	16	repeat	5.0
+4508606	20.17	1.089	COMPLETED	38.65	threads	32	False	32	warmup	
+4508607	19.639	1.064	COMPLETED	18.93	threads	32	False	32	repeat	1.0
+4508608	19.833	1.064	COMPLETED	18.59	threads	32	False	32	repeat	2.0
+4508609	19.542	1.055	COMPLETED	56.91	threads	32	False	32	repeat	3.0
+4508610	21.295	1.124	COMPLETED	0.15	threads	32	False	32	repeat	4.0
+4508611	19.804	1.06	COMPLETED	6.34	threads	32	False	32	repeat	5.0
+4508612	3.333	0.948	COMPLETED	1.53	input_size	1000	False	4	warmup	
+4508613	2.065	0.156	COMPLETED	48.57	input_size	1000	False	4	repeat	1.0
+4508614	2.148	0.158	COMPLETED	16.79	input_size	1000	False	4	repeat	2.0
+4508615	2.125	0.149	COMPLETED	14.34	input_size	1000	False	4	repeat	3.0
+4508616	1.779	0.116	COMPLETED	0.0	input_size	1000	False	4	repeat	4.0
+4508617	2.06	0.139	COMPLETED	5.73	input_size	1000	False	4	repeat	5.0
+4508618	8.787	1.278	COMPLETED	1.53	input_size	2000	False	4	warmup	
+4508619	8.072	0.42	COMPLETED	16.72	input_size	2000	False	4	repeat	1.0
+4508620	8.053	0.412	COMPLETED	15.75	input_size	2000	False	4	repeat	2.0
+4508621	8.439	0.425	COMPLETED	0.08	input_size	2000	False	4	repeat	3.0
+4508622	7.9	0.401	COMPLETED	0.22	input_size	2000	False	4	repeat	4.0
+4508623	8.321	0.419	COMPLETED	0.66	input_size	2000	False	4	repeat	5.0
+4508624	19.323	1.047	COMPLETED	1.31	input_size	4000	False	4	warmup	
+4508625	20.443	1.103	COMPLETED	19.47	input_size	4000	False	4	repeat	1.0
+4508626	20.111	1.08	COMPLETED	33.79	input_size	4000	False	4	repeat	2.0
+4508627	20.004	1.085	COMPLETED	0.22	input_size	4000	False	4	repeat	3.0
+4508628	19.954	1.081	COMPLETED	37.41	input_size	4000	False	4	repeat	4.0
+4508629	19.296	1.069	COMPLETED	30.38	input_size	4000	False	4	repeat	5.0
+4508630	37.59	3.997	COMPLETED	759.16	input_size	8000	False	4	warmup	
+4508631	36.132	2.87	COMPLETED	892.04	input_size	8000	False	4	repeat	1.0
+4508632	38.125	2.915	COMPLETED	824.11	input_size	8000	False	4	repeat	2.0
+4508633	36.446	2.837	COMPLETED	804.99	input_size	8000	False	4	repeat	3.0
+4508634	36.13	2.843	COMPLETED	732.33	input_size	8000	False	4	repeat	4.0
+4508635	36.153	2.899	COMPLETED	906.52	input_size	8000	False	4	repeat	5.0
+4508636	112.363	8.856	COMPLETED	2225.76	input_size	12000	False	4	warmup	
+4508637	105.716	7.272	COMPLETED	2069.05	input_size	12000	False	4	repeat	1.0
+4508638	108.366	7.439	COMPLETED	2174.79	input_size	12000	False	4	repeat	2.0
+4508639	109.319	7.419	COMPLETED	2250.61	input_size	12000	False	4	repeat	3.0
+4508640	108.923	7.484	COMPLETED	2334.78	input_size	12000	False	4	repeat	4.0
+4508641	109.08	7.466	COMPLETED	2110.94	input_size	12000	False	4	repeat	5.0
+4508642	6.145	0.889	COMPLETED	0.22	n_labels	10	False	4	warmup	
+4508643	3.926	0.377	COMPLETED	0.0	n_labels	10	False	4	repeat	1.0
+4508644	4.044	0.381	COMPLETED	21.88	n_labels	10	False	4	repeat	2.0
+4508645	3.987	0.378	COMPLETED	0.0	n_labels	10	False	4	repeat	3.0
+4508646	6.347	0.464	COMPLETED	0.0	n_labels	10	False	4	repeat	4.0
+4508647	3.974	0.379	COMPLETED	0.0	n_labels	10	False	4	repeat	5.0
+4508648	20.668	1.122	COMPLETED	76.53	n_labels	20	False	4	warmup	
+4508649	20.369	1.097	COMPLETED	82.79	n_labels	20	False	4	repeat	1.0
+4508650	20.946	1.132	COMPLETED	76.34	n_labels	20	False	4	repeat	2.0
+4508651	20.466	1.107	COMPLETED	76.34	n_labels	20	False	4	repeat	3.0
+4508652	20.165	1.083	COMPLETED	14.88	n_labels	20	False	4	repeat	4.0
+4508653	20.601	1.111	COMPLETED	76.12	n_labels	20	False	4	repeat	5.0
+4508654	26.383	2.14	COMPLETED	179.34	n_labels	40	False	4	warmup	
+4508655	23.467	1.355	COMPLETED	113.82	n_labels	40	False	4	repeat	1.0
+4508656	24.322	1.4	COMPLETED	79.89	n_labels	40	False	4	repeat	2.0
+4508657	23.972	1.37	COMPLETED	64.31	n_labels	40	False	4	repeat	3.0
+4508658	23.257	1.362	COMPLETED	122.42	n_labels	40	False	4	repeat	4.0
+4508659	23.287	1.349	COMPLETED	75.85	n_labels	40	False	4	repeat	5.0
+4508660	618.983	39.278	COMPLETED	6301.3	binsize	1	False	4	warmup	
+4508661	618.613	38.921	COMPLETED	6109.25	binsize	1	False	4	repeat	1.0
+4508662	619.896	38.929	COMPLETED	6185.54	binsize	1	False	4	repeat	2.0
+4508663	620.357	38.861	COMPLETED	6112.12	binsize	1	False	4	repeat	3.0
+4508664	618.875	38.807	COMPLETED	6066.11	binsize	1	False	4	repeat	4.0
+4508665	614.785	38.743	COMPLETED	6150.11	binsize	1	False	4	repeat	5.0
+4508666	450.209	21.474	COMPLETED	1785.44	binsize	2	False	4	warmup	
+4508667	460.111	21.174	COMPLETED	1587.26	binsize	2	False	4	repeat	1.0
+4508668	452.255	20.8	COMPLETED	1601.98	binsize	2	False	4	repeat	2.0
+4508669	452.622	20.924	COMPLETED	1388.24	binsize	2	False	4	repeat	3.0
+4508670	451.314	20.851	COMPLETED	1526.36	binsize	2	False	4	repeat	4.0
+4508671	461.19	21.218	COMPLETED	1586.53	binsize	2	False	4	repeat	5.0
+4508672	89.72	4.477	COMPLETED	304.71	binsize	4	False	4	warmup	
+4508673	93.334	4.62	COMPLETED	244.01	binsize	4	False	4	repeat	1.0
+4508674	92.637	4.601	COMPLETED	305.4	binsize	4	False	4	repeat	2.0
+4508675	92.381	4.573	COMPLETED	304.84	binsize	4	False	4	repeat	3.0
+4508676	92.335	4.612	COMPLETED	381.3	binsize	4	False	4	repeat	4.0
+4508677	89.708	4.484	COMPLETED	386.11	binsize	4	False	4	repeat	5.0
+4508678	20.119	1.078	COMPLETED	0.0	binsize	8	False	4	warmup	
+4508679	20.606	1.1	COMPLETED	0.0	binsize	8	False	4	repeat	1.0
+4508680	21.925	1.155	COMPLETED	18.81	binsize	8	False	4	repeat	2.0
+4508681	20.12	1.079	COMPLETED	18.81	binsize	8	False	4	repeat	3.0
+4508682	20.17	1.082	COMPLETED	18.72	binsize	8	False	4	repeat	4.0
+4508683	19.882	1.069	COMPLETED	0.22	binsize	8	False	4	repeat	5.0
+4508684	1.83	0.254	COMPLETED	0.0	binsize	16	False	4	warmup	
+4508685	1.785	0.204	COMPLETED	0.0	binsize	16	False	4	repeat	1.0
+4508686	1.663	0.204	COMPLETED	0.22	binsize	16	False	4	repeat	2.0
+4508687	1.711	0.202	COMPLETED	0.0	binsize	16	False	4	repeat	3.0
+4508688	1.828	0.214	COMPLETED	0.0	binsize	16	False	4	repeat	4.0
+4508689	1.835	0.212	COMPLETED	0.0	binsize	16	False	4	repeat	5.0
+4508690	9.411	0.754	COMPLETED	8.75	radius	2	False	4	warmup	
+4508691	7.952	0.646	COMPLETED	0.0	radius	2	False	4	repeat	1.0
+4508692	8.067	0.645	COMPLETED	19.25	radius	2	False	4	repeat	2.0
+4508693	10.004	0.72	COMPLETED	18.81	radius	2	False	4	repeat	3.0
+4508694	8.388	0.657	COMPLETED	0.0	radius	2	False	4	repeat	4.0
+4508695	8.059	0.64	COMPLETED	0.0	radius	2	False	4	repeat	5.0
+4508696	7.373	0.641	COMPLETED	23.41	radius	4	False	4	warmup	
+4508697	7.535	0.61	COMPLETED	19.14	radius	4	False	4	repeat	1.0
+4508698	7.354	0.596	COMPLETED	17.2	radius	4	False	4	repeat	2.0
+4508699	7.487	0.612	COMPLETED	20.12	radius	4	False	4	repeat	3.0
+4508700	7.378	0.616	COMPLETED	76.56	radius	4	False	4	repeat	4.0
+4508701	8.156	0.646	COMPLETED	76.78	radius	4	False	4	repeat	5.0
+4508702	20.246	1.089	COMPLETED	18.81	radius	8	False	4	warmup	
+4508703	20.336	1.085	COMPLETED	18.81	radius	8	False	4	repeat	1.0
+4508704	20.421	1.111	COMPLETED	76.34	radius	8	False	4	repeat	2.0
+4508705	20.779	1.099	COMPLETED	0.22	radius	8	False	4	repeat	3.0
+4508706	20.033	1.091	COMPLETED	76.12	radius	8	False	4	repeat	4.0
+4508707	20.068	1.088	COMPLETED	75.69	radius	8	False	4	repeat	5.0
+4508708	31.304	1.693	COMPLETED	35.21	radius	16	False	4	warmup	
+4508709	31.24	1.666	COMPLETED	35.64	radius	16	False	4	repeat	1.0
+4508710	31.761	1.653	COMPLETED	36.09	radius	16	False	4	repeat	2.0
+4508711	31.368	1.677	COMPLETED	35.78	radius	16	False	4	repeat	3.0
+4508712	31.28	1.657	COMPLETED	34.37	radius	16	False	4	repeat	4.0
+4508713	32.631	1.73	COMPLETED	76.81	radius	16	False	4	repeat	5.0
+4508714	9.027	0.56	COMPLETED	19.18	n_clusters	5	False	4	warmup	
+4508715	9.917	0.589	COMPLETED	0.0	n_clusters	5	False	4	repeat	1.0
+4508716	9.348	0.57	COMPLETED	18.81	n_clusters	5	False	4	repeat	2.0
+4508717	9.151	0.567	COMPLETED	19.03	n_clusters	5	False	4	repeat	3.0
+4508718	9.184	0.559	COMPLETED	0.0	n_clusters	5	False	4	repeat	4.0
+4508719	9.134	0.561	COMPLETED	12.25	n_clusters	5	False	4	repeat	5.0
+4508720	20.288	1.087	COMPLETED	6.59	n_clusters	10	False	4	warmup	
+4508721	21.086	1.128	COMPLETED	76.12	n_clusters	10	False	4	repeat	1.0
+4508722	20.578	1.11	COMPLETED	76.34	n_clusters	10	False	4	repeat	2.0
+4508723	20.311	1.104	COMPLETED	76.56	n_clusters	10	False	4	repeat	3.0
+4508724	20.454	1.112	COMPLETED	75.91	n_clusters	10	False	4	repeat	4.0
+4508725	19.761	1.061	COMPLETED	0.22	n_clusters	10	False	4	repeat	5.0
+4508726	30.081	1.635	COMPLETED	0.0	n_clusters	20	False	4	warmup	
+4508727	30.195	1.676	COMPLETED	76.56	n_clusters	20	False	4	repeat	1.0
+4508728	27.794	1.561	COMPLETED	38.06	n_clusters	20	False	4	repeat	2.0
+4508729	27.618	1.541	COMPLETED	18.95	n_clusters	20	False	4	repeat	3.0
+4508730	28.383	1.586	COMPLETED	0.22	n_clusters	20	False	4	repeat	4.0
+4508731	28.846	1.592	COMPLETED	18.81	n_clusters	20	False	4	repeat	5.0
+4508732	20.163	1.079	COMPLETED	16.62	clustering	kmeans	False	4	warmup	
+4508733	19.982	1.077	COMPLETED	18.81	clustering	kmeans	False	4	repeat	1.0
+4508734	21.572	1.137	COMPLETED	19.25	clustering	kmeans	False	4	repeat	2.0
+4508735	20.362	1.08	COMPLETED	0.0	clustering	kmeans	False	4	repeat	3.0
+4508736	22.099	1.145	COMPLETED	38.28	clustering	kmeans	False	4	repeat	4.0
+4508737	19.81	1.07	COMPLETED	19.03	clustering	kmeans	False	4	repeat	5.0
+4508738	75.322	4.014	COMPLETED	38.86	clustering	gmm	False	4	warmup	
+4508739	72.672	3.798	COMPLETED	0.0	clustering	gmm	False	4	repeat	1.0
+4508740	73.043	3.831	COMPLETED	0.0	clustering	gmm	False	4	repeat	2.0
+4508741	73.713	3.837	COMPLETED	0.0	clustering	gmm	False	4	repeat	3.0
+4508742	72.853	3.81	COMPLETED	19.25	clustering	gmm	False	4	repeat	4.0
+4508743	73.208	3.815	COMPLETED	19.03	clustering	gmm	False	4	repeat	5.0
+4508744	2964.285	731.845	COMPLETED	1556.11	clustering	leiden	False	4	warmup	
+4508745	2961.228	719.042	COMPLETED	1533.48	clustering	leiden	False	4	repeat	1.0
+4508746	2959.742	722.985	COMPLETED	1533.7	clustering	leiden	False	4	repeat	2.0
+4508747	2995.93	747.088	COMPLETED	1533.62	clustering	leiden	False	4	repeat	3.0
+4508748	3015.957	766.833	COMPLETED	1533.83	clustering	leiden	False	4	repeat	4.0
+4508749	3014.684	761.723	COMPLETED	1533.54	clustering	leiden	False	4	repeat	5.0
+4508750	16.644	0.94	COMPLETED	0.0	neighborhood	square	False	4	warmup	
+4508751	15.234	0.882	COMPLETED	18.16	neighborhood	square	False	4	repeat	1.0
+4508752	15.31	0.886	COMPLETED	0.22	neighborhood	square	False	4	repeat	2.0
+4508753	15.417	0.891	COMPLETED	0.0	neighborhood	square	False	4	repeat	3.0
+4508754	15.422	0.887	COMPLETED	0.0	neighborhood	square	False	4	repeat	4.0
+4508755	15.547	0.897	COMPLETED	0.0	neighborhood	square	False	4	repeat	5.0
+4508756	10.581	0.794	COMPLETED	0.44	neighborhood	circle	False	4	warmup	
+4508757	10.343	0.697	COMPLETED	0.0	neighborhood	circle	False	4	repeat	1.0
+4508758	10.535	0.705	COMPLETED	18.38	neighborhood	circle	False	4	repeat	2.0
+4508759	10.539	0.706	COMPLETED	0.0	neighborhood	circle	False	4	repeat	3.0
+4508760	10.589	0.704	COMPLETED	38.06	neighborhood	circle	False	4	repeat	4.0
+4508761	10.396	0.701	COMPLETED	75.91	neighborhood	circle	False	4	repeat	5.0
+4508762	10.049	0.783	COMPLETED	80.94	neighborhood	gaussian	False	4	warmup	
+4508763	10.209	0.725	COMPLETED	27.34	neighborhood	gaussian	False	4	repeat	1.0
+4508764	10.196	0.737	COMPLETED	27.12	neighborhood	gaussian	False	4	repeat	2.0
+4508765	9.964	0.719	COMPLETED	84.22	neighborhood	gaussian	False	4	repeat	3.0
+4508766	10.392	0.715	COMPLETED	3.5	neighborhood	gaussian	False	4	repeat	4.0
+4508767	11.004	0.751	COMPLETED	1.97	neighborhood	gaussian	False	4	repeat	5.0

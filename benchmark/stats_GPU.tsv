@@ -1,0 +1,157 @@
+JobID	CPU time [s]	wall time [s]	State	max memory [MB]	parameter	value	gpu	threads	phase	repeat_idx
+4508576	4.059	9.755	COMPLETED	1559.61	input_size	1000	True		warmup	
+4508577	0.055	0.041	COMPLETED	4.25	input_size	1000	True		repeat	1.0
+4508578	0.053	0.046	COMPLETED	4.0	input_size	1000	True		repeat	2.0
+4508579	0.053	0.045	COMPLETED	4.0	input_size	1000	True		repeat	3.0
+4508580	0.053	0.045	COMPLETED	4.0	input_size	1000	True		repeat	4.0
+4508581	0.052	0.044	COMPLETED	4.0	input_size	1000	True		repeat	5.0
+4508582	0.999	1.283	COMPLETED	64.66	input_size	2000	True		warmup	
+4508583	0.098	0.091	COMPLETED	15.53	input_size	2000	True		repeat	1.0
+4508584	0.097	0.091	COMPLETED	15.63	input_size	2000	True		repeat	2.0
+4508585	0.098	0.091	COMPLETED	15.64	input_size	2000	True		repeat	3.0
+4508586	0.097	0.091	COMPLETED	15.64	input_size	2000	True		repeat	4.0
+4508587	0.099	0.092	COMPLETED	15.64	input_size	2000	True		repeat	5.0
+4508588	1.222	1.528	COMPLETED	84.35	input_size	4000	True		warmup	
+4508589	0.276	0.264	COMPLETED	56.93	input_size	4000	True		repeat	1.0
+4508590	0.264	0.253	COMPLETED	60.81	input_size	4000	True		repeat	2.0
+4508591	0.272	0.26	COMPLETED	60.81	input_size	4000	True		repeat	3.0
+4508592	0.26	0.249	COMPLETED	60.82	input_size	4000	True		repeat	4.0
+4508593	0.239	0.23	COMPLETED	60.81	input_size	4000	True		repeat	5.0
+4508594	2.228	2.764	COMPLETED	278.59	input_size	8000	True		warmup	
+4508595	0.745	0.74	COMPLETED	242.17	input_size	8000	True		repeat	1.0
+4508596	0.742	0.735	COMPLETED	238.15	input_size	8000	True		repeat	2.0
+4508597	0.746	0.738	COMPLETED	236.16	input_size	8000	True		repeat	3.0
+4508598	0.788	0.783	COMPLETED	244.37	input_size	8000	True		repeat	4.0
+4508599	0.748	0.74	COMPLETED	234.16	input_size	8000	True		repeat	5.0
+4508600	4.842	5.788	COMPLETED	806.21	input_size	12000	True		warmup	
+4508601	2.095	2.09	COMPLETED	547.34	input_size	12000	True		repeat	1.0
+4508602	2.097	2.092	COMPLETED	549.34	input_size	12000	True		repeat	2.0
+4508603	1.983	1.975	COMPLETED	543.33	input_size	12000	True		repeat	3.0
+4508604	1.975	1.972	COMPLETED	549.32	input_size	12000	True		repeat	4.0
+4508605	1.753	1.748	COMPLETED	549.32	input_size	12000	True		repeat	5.0
+4508606	0.441	0.612	COMPLETED	37.29	n_labels	10	True		warmup	
+4508607	0.156	0.152	COMPLETED	15.19	n_labels	10	True		repeat	1.0
+4508608	0.151	0.144	COMPLETED	60.9	n_labels	10	True		repeat	2.0
+4508609	0.152	0.145	COMPLETED	60.75	n_labels	10	True		repeat	3.0
+4508610	0.18	0.173	COMPLETED	60.82	n_labels	10	True		repeat	4.0
+4508611	0.153	0.148	COMPLETED	60.75	n_labels	10	True		repeat	5.0
+4508612	0.316	0.3	COMPLETED	60.75	n_labels	20	True		warmup	
+4508613	0.294	0.281	COMPLETED	60.75	n_labels	20	True		repeat	1.0
+4508614	0.278	0.269	COMPLETED	60.75	n_labels	20	True		repeat	2.0
+4508615	0.312	0.301	COMPLETED	60.75	n_labels	20	True		repeat	3.0
+4508616	0.297	0.288	COMPLETED	60.75	n_labels	20	True		repeat	4.0
+4508617	0.287	0.277	COMPLETED	60.75	n_labels	20	True		repeat	5.0
+4508618	0.889	1.056	COMPLETED	61.25	n_labels	40	True		warmup	
+4508619	0.473	0.452	COMPLETED	60.78	n_labels	40	True		repeat	1.0
+4508620	0.394	0.376	COMPLETED	60.75	n_labels	40	True		repeat	2.0
+4508621	0.45	0.43	COMPLETED	60.75	n_labels	40	True		repeat	3.0
+4508622	0.456	0.43	COMPLETED	60.75	n_labels	40	True		repeat	4.0
+4508623	0.457	0.434	COMPLETED	60.75	n_labels	40	True		repeat	5.0
+4508624	12.561	12.796	COMPLETED	343.38	binsize	1	True		warmup	
+4508625	8.754	9.019	COMPLETED	122.25	binsize	1	True		repeat	1.0
+4508626	8.824	9.082	COMPLETED	122.07	binsize	1	True		repeat	2.0
+4508627	8.912	9.175	COMPLETED	122.08	binsize	1	True		repeat	3.0
+4508628	8.975	9.23	COMPLETED	122.07	binsize	1	True		repeat	4.0
+4508629	9.02	9.283	COMPLETED	122.07	binsize	1	True		repeat	5.0
+4508630	3.816	4.004	COMPLETED	8.0	binsize	2	True		warmup	
+4508631	2.32	2.328	COMPLETED	0.0	binsize	2	True		repeat	1.0
+4508632	2.321	2.328	COMPLETED	0.0	binsize	2	True		repeat	2.0
+4508633	2.326	2.333	COMPLETED	0.0	binsize	2	True		repeat	3.0
+4508634	2.335	2.344	COMPLETED	0.0	binsize	2	True		repeat	4.0
+4508635	2.326	2.334	COMPLETED	0.0	binsize	2	True		repeat	5.0
+4508636	0.953	0.913	COMPLETED	0.25	binsize	4	True		warmup	
+4508637	0.549	0.542	COMPLETED	0.0	binsize	4	True		repeat	1.0
+4508638	0.543	0.536	COMPLETED	0.0	binsize	4	True		repeat	2.0
+4508639	0.539	0.532	COMPLETED	0.0	binsize	4	True		repeat	3.0
+4508640	0.543	0.533	COMPLETED	0.0	binsize	4	True		repeat	4.0
+4508641	0.546	0.537	COMPLETED	0.0	binsize	4	True		repeat	5.0
+4508642	0.208	0.201	COMPLETED	0.0	binsize	8	True		warmup	
+4508643	0.221	0.214	COMPLETED	0.0	binsize	8	True		repeat	1.0
+4508644	0.257	0.247	COMPLETED	0.0	binsize	8	True		repeat	2.0
+4508645	0.248	0.239	COMPLETED	0.0	binsize	8	True		repeat	3.0
+4508646	0.23	0.225	COMPLETED	0.0	binsize	8	True		repeat	4.0
+4508647	0.255	0.248	COMPLETED	0.0	binsize	8	True		repeat	5.0
+4508648	0.382	0.392	COMPLETED	0.0	binsize	16	True		warmup	
+4508649	0.188	0.181	COMPLETED	0.0	binsize	16	True		repeat	1.0
+4508650	0.203	0.19	COMPLETED	0.0	binsize	16	True		repeat	2.0
+4508651	0.152	0.146	COMPLETED	0.0	binsize	16	True		repeat	3.0
+4508652	0.148	0.144	COMPLETED	0.0	binsize	16	True		repeat	4.0
+4508653	0.149	0.143	COMPLETED	0.0	binsize	16	True		repeat	5.0
+4508654	0.405	0.4	COMPLETED	0.25	radius	2	True		warmup	
+4508655	0.261	0.254	COMPLETED	0.0	radius	2	True		repeat	1.0
+4508656	0.253	0.246	COMPLETED	0.0	radius	2	True		repeat	2.0
+4508657	0.272	0.264	COMPLETED	0.0	radius	2	True		repeat	3.0
+4508658	0.302	0.293	COMPLETED	0.0	radius	2	True		repeat	4.0
+4508659	0.3	0.292	COMPLETED	0.0	radius	2	True		repeat	5.0
+4508660	0.363	0.376	COMPLETED	0.0	radius	4	True		warmup	
+4508661	0.239	0.23	COMPLETED	0.0	radius	4	True		repeat	1.0
+4508662	0.235	0.225	COMPLETED	0.0	radius	4	True		repeat	2.0
+4508663	0.235	0.226	COMPLETED	0.0	radius	4	True		repeat	3.0
+4508664	0.212	0.202	COMPLETED	0.0	radius	4	True		repeat	4.0
+4508665	0.216	0.208	COMPLETED	0.0	radius	4	True		repeat	5.0
+4508666	0.225	0.214	COMPLETED	0.0	radius	8	True		warmup	
+4508667	0.216	0.206	COMPLETED	0.0	radius	8	True		repeat	1.0
+4508668	0.215	0.206	COMPLETED	0.0	radius	8	True		repeat	2.0
+4508669	0.207	0.196	COMPLETED	0.0	radius	8	True		repeat	3.0
+4508670	0.2	0.192	COMPLETED	0.0	radius	8	True		repeat	4.0
+4508671	0.225	0.216	COMPLETED	0.0	radius	8	True		repeat	5.0
+4508672	0.41	0.426	COMPLETED	0.25	radius	16	True		warmup	
+4508673	0.176	0.17	COMPLETED	0.0	radius	16	True		repeat	1.0
+4508674	0.237	0.228	COMPLETED	0.0	radius	16	True		repeat	2.0
+4508675	0.233	0.225	COMPLETED	0.0	radius	16	True		repeat	3.0
+4508676	0.228	0.22	COMPLETED	0.0	radius	16	True		repeat	4.0
+4508677	0.22	0.211	COMPLETED	0.0	radius	16	True		repeat	5.0
+4508678	0.294	0.285	COMPLETED	0.0	n_clusters	5	True		warmup	
+4508679	0.277	0.268	COMPLETED	0.0	n_clusters	5	True		repeat	1.0
+4508680	0.235	0.225	COMPLETED	0.0	n_clusters	5	True		repeat	2.0
+4508681	0.257	0.248	COMPLETED	0.0	n_clusters	5	True		repeat	3.0
+4508682	0.296	0.286	COMPLETED	0.0	n_clusters	5	True		repeat	4.0
+4508683	0.286	0.276	COMPLETED	0.0	n_clusters	5	True		repeat	5.0
+4508684	0.282	0.271	COMPLETED	0.0	n_clusters	10	True		warmup	
+4508685	0.286	0.272	COMPLETED	0.0	n_clusters	10	True		repeat	1.0
+4508686	0.262	0.251	COMPLETED	0.0	n_clusters	10	True		repeat	2.0
+4508687	0.29	0.279	COMPLETED	0.0	n_clusters	10	True		repeat	3.0
+4508688	0.262	0.253	COMPLETED	0.0	n_clusters	10	True		repeat	4.0
+4508689	0.252	0.242	COMPLETED	0.0	n_clusters	10	True		repeat	5.0
+4508690	0.247	0.239	COMPLETED	0.0	n_clusters	20	True		warmup	
+4508691	0.242	0.233	COMPLETED	0.0	n_clusters	20	True		repeat	1.0
+4508692	0.237	0.228	COMPLETED	0.0	n_clusters	20	True		repeat	2.0
+4508693	0.274	0.266	COMPLETED	0.0	n_clusters	20	True		repeat	3.0
+4508694	0.268	0.258	COMPLETED	0.0	n_clusters	20	True		repeat	4.0
+4508695	0.23	0.222	COMPLETED	0.0	n_clusters	20	True		repeat	5.0
+4508696	0.289	0.28	COMPLETED	0.0	clustering	kmeans	True		warmup	
+4508697	0.285	0.278	COMPLETED	0.0	clustering	kmeans	True		repeat	1.0
+4508698	0.257	0.252	COMPLETED	0.0	clustering	kmeans	True		repeat	2.0
+4508699	0.292	0.281	COMPLETED	0.0	clustering	kmeans	True		repeat	3.0
+4508700	0.295	0.284	COMPLETED	0.0	clustering	kmeans	True		repeat	4.0
+4508701	0.281	0.27	COMPLETED	0.0	clustering	kmeans	True		repeat	5.0
+4508702	5.863	13.249	COMPLETED	877.23	clustering	gmm	True		warmup	
+4508703	0.618	0.575	COMPLETED	35.53	clustering	gmm	True		repeat	1.0
+4508704	2.003	1.964	COMPLETED	11.25	clustering	gmm	True		repeat	2.0
+4508705	0.601	0.568	COMPLETED	0.0	clustering	gmm	True		repeat	3.0
+4508706	2.01	1.948	COMPLETED	0.0	clustering	gmm	True		repeat	4.0
+4508707	0.564	0.535	COMPLETED	0.0	clustering	gmm	True		repeat	5.0
+4508708	7.537	9.246	COMPLETED	563.25	clustering	leiden	True		warmup	
+4508709	6.477	6.423	COMPLETED	42.9	clustering	leiden	True		repeat	1.0
+4508710	6.56	6.494	COMPLETED	0.25	clustering	leiden	True		repeat	2.0
+4508711	6.613	6.543	COMPLETED	0.0	clustering	leiden	True		repeat	3.0
+4508712	6.638	6.567	COMPLETED	0.0	clustering	leiden	True		repeat	4.0
+4508713	6.693	6.621	COMPLETED	0.0	clustering	leiden	True		repeat	5.0
+4508714	0.205	0.195	COMPLETED	0.0	neighborhood	square	True		warmup	
+4508715	0.233	0.221	COMPLETED	0.0	neighborhood	square	True		repeat	1.0
+4508716	0.263	0.252	COMPLETED	0.0	neighborhood	square	True		repeat	2.0
+4508717	0.26	0.251	COMPLETED	0.0	neighborhood	square	True		repeat	3.0
+4508718	0.245	0.234	COMPLETED	0.0	neighborhood	square	True		repeat	4.0
+4508719	0.233	0.224	COMPLETED	0.0	neighborhood	square	True		repeat	5.0
+4508720	0.317	0.322	COMPLETED	0.25	neighborhood	circle	True		warmup	
+4508721	0.222	0.213	COMPLETED	0.0	neighborhood	circle	True		repeat	1.0
+4508722	0.238	0.229	COMPLETED	0.0	neighborhood	circle	True		repeat	2.0
+4508723	0.276	0.266	COMPLETED	0.0	neighborhood	circle	True		repeat	3.0
+4508724	0.249	0.242	COMPLETED	0.0	neighborhood	circle	True		repeat	4.0
+4508725	0.261	0.254	COMPLETED	0.0	neighborhood	circle	True		repeat	5.0
+4508726	0.511	0.483	COMPLETED	0.75	neighborhood	gaussian	True		warmup	
+4508727	0.297	0.287	COMPLETED	0.0	neighborhood	gaussian	True		repeat	1.0
+4508728	0.258	0.251	COMPLETED	0.0	neighborhood	gaussian	True		repeat	2.0
+4508729	0.243	0.235	COMPLETED	0.0	neighborhood	gaussian	True		repeat	3.0
+4508730	0.246	0.239	COMPLETED	0.0	neighborhood	gaussian	True		repeat	4.0
+4508731	0.257	0.25	COMPLETED	0.0	neighborhood	gaussian	True		repeat	5.0
