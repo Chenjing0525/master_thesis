@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-
 import argparse
 from pathlib import Path
 import os
@@ -18,7 +16,8 @@ def run_benchmark(
     gpu=False,
     seed=0,
 ):
-    """
+    # Added by ChatGPT during AI-assisted code inspection for better user feedback.
+    """   
     Run SubDomain analysis for one parameter combination.
 
     Parameters
@@ -33,7 +32,7 @@ def run_benchmark(
     sd.SubDomain
         The SubDomain object after domain identification.
     """
-    os.environ["MPLBACKEND"] = "pdf"
+    os.environ["MPLBACKEND"] = "pdf"  #Niklas wrote
     arr = np.load(input_path, allow_pickle=False)
 
     domaindetection = sd.SubDomain(arr)
@@ -47,7 +46,7 @@ def run_benchmark(
         gpu=gpu,
         random_state=seed,
     )
-    print(f"✅ Finished: {Path(input_path).name}")
+    print(f"✅ Finished: {Path(input_path).name}") # Added by ChatGPT during AI-assisted code inspection for better user feedback.
     return domaindetection
 
 
